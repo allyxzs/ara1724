@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1724 logo">
+<rect width="240" height="240" rx="52" fill="#120826"/>
+<rect x="48" y="52" width="144" height="120" rx="12" fill="none" stroke="#f5f0ff" stroke-width="8"/>
+<path d="M120 52 V172 M48 112 H192" stroke="#f5f0ff" stroke-width="6"/>
+<g fill="none" stroke="#a78bfa" stroke-width="7"><circle cx="84" cy="82" r="20"/><circle cx="156" cy="82" r="20"/></g>
+<circle cx="84" cy="82" r="7" fill="#f472b6"/><circle cx="156" cy="82" r="7" fill="#f472b6"/>
+<circle cx="120" cy="150" r="14" fill="#d9f99d"/>
+<text x="120" y="216" font-family="sans-serif" font-size="26" font-weight="800" fill="#f5f0ff" text-anchor="middle">ARA 1724</text>
+</svg>
