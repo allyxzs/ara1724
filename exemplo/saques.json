@@ -1,0 +1,112 @@
+{
+  "serves": [
+    {
+      "side": "deuce",
+      "target": "wide",
+      "speed_kmh": 188,
+      "in": true,
+      "spin": "flat",
+      "second": false,
+      "won": true
+    },
+    {
+      "side": "ad",
+      "target": "t",
+      "speed_kmh": 176,
+      "in": true,
+      "spin": "slice",
+      "second": false,
+      "won": true
+    },
+    {
+      "side": "deuce",
+      "target": "body",
+      "speed_kmh": 171,
+      "in": true,
+      "spin": "kick",
+      "second": false,
+      "won": false
+    },
+    {
+      "side": "ad",
+      "target": "wide",
+      "speed_kmh": 183,
+      "in": false,
+      "spin": "flat",
+      "second": false,
+      "won": false
+    },
+    {
+      "side": "ad",
+      "target": "body",
+      "speed_kmh": 142,
+      "in": true,
+      "spin": "kick",
+      "second": true,
+      "won": true
+    },
+    {
+      "side": "deuce",
+      "target": "t",
+      "speed_kmh": 191,
+      "in": true,
+      "spin": "flat",
+      "second": false,
+      "won": true
+    },
+    {
+      "side": "deuce",
+      "target": "wide",
+      "speed_kmh": 179,
+      "in": false,
+      "spin": "slice",
+      "second": false,
+      "won": false
+    },
+    {
+      "side": "deuce",
+      "target": "body",
+      "speed_kmh": 138,
+      "in": true,
+      "spin": "kick",
+      "second": true,
+      "won": false
+    },
+    {
+      "side": "ad",
+      "target": "t",
+      "speed_kmh": 185,
+      "in": true,
+      "spin": "flat",
+      "second": false,
+      "won": true
+    },
+    {
+      "side": "ad",
+      "target": "wide",
+      "speed_kmh": 174,
+      "in": true,
+      "spin": "slice",
+      "second": false,
+      "won": true
+    },
+    {
+      "side": "deuce",
+      "target": "t",
+      "speed_kmh": 168,
+      "in": true,
+      "spin": "slice",
+      "second": false,
+      "won": false
+    },
+    {
+      "side": "ad",
+      "target": "body",
+      "speed_kmh": 166,
+      "in": false,
+      "spin": "flat",
+      "second": false,
+      "won": false
+    }
+  ]
+}
